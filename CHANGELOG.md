@@ -12,6 +12,10 @@ README.
 
 ## [Unreleased]
 
+### Changed
+
+- Built with Node 26.15.1.
+
 ## [1.0.4.6] - 2026-11-03
 
 ### Changed
